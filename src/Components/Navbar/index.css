@@ -1,0 +1,55 @@
+.navbar {
+  height: 100px;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f7fbff;
+}
+.logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 120px; 
+}
+
+.nav-pages {
+  display: flex;
+  gap: 30px;
+}
+
+
+.nav-auth {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+
+.nav-pages p,
+.nav-auth p {
+  margin: 0;
+  padding: 6px;
+  cursor: pointer;
+  color: #1E1E1E;
+}
+
+.signup-btn {
+  background-color: transparent;
+  border: 1px solid #0b5c5b;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #0b5c5b;
+}
+
+.lang {
+  padding: 6px;   
+}

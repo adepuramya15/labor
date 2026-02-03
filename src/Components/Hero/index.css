@@ -1,0 +1,50 @@
+.hero-container {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  background-color: #f7fbff;
+}
+
+.hero-left {
+  width: 50%;
+}
+
+.hero-left h1 {
+  font-size: 32px;
+  color: #0b5c5b;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  max-width: 520px;
+  font-size: 10px;
+  align-self: flex-start;
+}
+
+.hero-paragraph {
+    align-items: flex-start;
+}
+
+.get-started-btn {
+  background-color: #0b5c5b;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.hero-right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 100%;
+}
